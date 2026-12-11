@@ -1,0 +1,6 @@
+{
+  "name": "ION Edutech",
+  "description": "Gamified multi-role B2C and B2B coding and STEM learning platform with interactive lessons, quizzes, daily quests, and institutional tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
